@@ -1,2 +1,2 @@
 # nayandev
-This is my first Project in Git.
+This is my first git Repository.
